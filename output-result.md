@@ -1,0 +1,1 @@
+![output](https://github.com/dabbrata/ImageProcessingOutputChecker/blob/master/wiki_image/Screenshot%20(177).png)
